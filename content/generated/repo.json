@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28",
+  "fetched_at": "2026-11-30",
   "repos": {
     "adguard-home": {
       "full_name": "AdguardTeam/AdGuardHome",
@@ -8,7 +8,7 @@
       "license": "GPL-3.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-19",
-      "stars": 38918
+      "stars": 38946
     },
     "alertmanager": {
       "full_name": "prometheus/alertmanager",
@@ -17,7 +17,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-24",
-      "stars": 8714
+      "stars": 8718
     },
     "ansible": {
       "full_name": "ansible/ansible",
@@ -26,16 +26,16 @@
       "license": "GPL-3.0",
       "pushed_at": "2026-11-23",
       "released_at": "2026-11-02",
-      "stars": 71559
+      "stars": 71596
     },
     "argocd": {
       "full_name": "argoproj/argo-cd",
       "host": "github",
       "latest_release": "v3.6.3",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "released_at": "2026-11-24",
-      "stars": 24712
+      "stars": 24719
     },
     "argocd-image-updater": {
       "full_name": "argoproj-labs/argocd-image-updater",
@@ -51,18 +51,18 @@
       "host": "github",
       "latest_release": "v4.39.28",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "released_at": "2026-09-17",
-      "stars": 29760
+      "stars": 29770
     },
     "authentik": {
       "full_name": "goauthentik/authentik",
       "host": "github",
       "latest_release": "version/2026.8.7",
       "license": null,
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "released_at": "2026-11-25",
-      "stars": 26508
+      "stars": 26514
     },
     "cadvisor": {
       "full_name": "google/cadvisor",
@@ -71,23 +71,23 @@
       "license": null,
       "pushed_at": "2026-11-20",
       "released_at": "2026-11-18",
-      "stars": 19560
+      "stars": 19563
     },
     "calico": {
       "full_name": "projectcalico/calico",
       "host": "github",
       "latest_release": "v3.33.1",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-16",
-      "stars": 7435
+      "stars": 7437
     },
     "cert-manager": {
       "full_name": "cert-manager/cert-manager",
       "host": "github",
       "latest_release": "v1.21.3",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-10-23",
       "stars": 14180
     },
@@ -96,9 +96,9 @@
       "host": "github",
       "latest_release": "v1.20.5",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-17",
-      "stars": 25931
+      "stars": 25938
     },
     "cloud-init": {
       "full_name": "canonical/cloud-init",
@@ -107,7 +107,7 @@
       "license": null,
       "pushed_at": "2026-11-23",
       "released_at": "2026-07-29",
-      "stars": 3877
+      "stars": 3880
     },
     "cloudflared": {
       "full_name": "cloudflare/cloudflared",
@@ -116,25 +116,25 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-24",
       "released_at": "2026-11-23",
-      "stars": 16800
+      "stars": 16808
     },
     "cloudnative-pg": {
       "full_name": "cloudnative-pg/cloudnative-pg",
       "host": "github",
       "latest_release": "v1.30.2",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-17",
-      "stars": 9675
+      "stars": 9679
     },
     "crossplane": {
       "full_name": "crossplane/crossplane",
       "host": "github",
       "latest_release": "v2.5.0",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-24",
-      "stars": 12271
+      "stars": 12275
     },
     "csi-driver-nfs": {
       "full_name": "kubernetes-csi/csi-driver-nfs",
@@ -152,7 +152,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-27",
-      "stars": 38978
+      "stars": 39085
     },
     "dragonfly": {
       "full_name": "dragonflydb/dragonfly",
@@ -161,25 +161,25 @@
       "license": null,
       "pushed_at": "2026-11-28",
       "released_at": "2026-11-04",
-      "stars": 31959
+      "stars": 31963
     },
     "envoy-gateway": {
       "full_name": "envoyproxy/gateway",
       "host": "github",
       "latest_release": "v1.10.0",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-06",
-      "stars": 3174
+      "stars": 3175
     },
     "external-dns": {
       "full_name": "kubernetes-sigs/external-dns",
       "host": "github",
       "latest_release": "v0.24.0",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-26",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-10-23",
-      "stars": 9173
+      "stars": 9174
     },
     "external-secrets": {
       "full_name": "external-secrets/external-secrets",
@@ -188,7 +188,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-10",
-      "stars": 6969
+      "stars": 6970
     },
     "falco": {
       "full_name": "falcosecurity/falco",
@@ -197,7 +197,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-23",
       "released_at": "2026-10-29",
-      "stars": 9624
+      "stars": 9628
     },
     "flannel": {
       "full_name": "flannel-io/flannel",
@@ -213,9 +213,9 @@
       "host": "github",
       "latest_release": "v5.2.1",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-25",
-      "stars": 8214
+      "stars": 8218
     },
     "fluxcd": {
       "full_name": "fluxcd/flux2",
@@ -224,16 +224,16 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-25",
       "released_at": "2026-11-20",
-      "stars": 8563
+      "stars": 8565
     },
     "garage": {
       "full_name": "deuxfleurs-org/garage",
       "host": "github",
       "latest_release": null,
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-11-29",
       "released_at": null,
-      "stars": 4942
+      "stars": 4951
     },
     "gatekeeper": {
       "full_name": "open-policy-agent/gatekeeper",
@@ -249,9 +249,9 @@
       "host": "github",
       "latest_release": "v28.4.0",
       "license": "MIT",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-15",
-      "stars": 59345
+      "stars": 59361
     },
     "glitchtip": {
       "full_name": "glitchtip/glitchtip",
@@ -269,25 +269,25 @@
       "license": "MIT",
       "pushed_at": "2026-11-26",
       "released_at": null,
-      "stars": 21162
+      "stars": 21165
     },
     "gotify": {
       "full_name": "gotify/server",
       "host": "github",
       "latest_release": "v3.1.1",
       "license": null,
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-09-15",
-      "stars": 16242
+      "stars": 16244
     },
     "grafana": {
       "full_name": "grafana/grafana",
       "host": "github",
       "latest_release": "v13.3.2",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-24",
-      "stars": 78242
+      "stars": 78333
     },
     "grafana-alloy": {
       "full_name": "grafana/alloy",
@@ -296,7 +296,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-13",
-      "stars": 3715
+      "stars": 3716
     },
     "grafana-oncall": {
       "full_name": "grafana/oncall",
@@ -312,7 +312,7 @@
       "host": "github",
       "latest_release": null,
       "license": null,
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-11-30",
       "released_at": null,
       "stars": 8188
     },
@@ -323,34 +323,34 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-12",
-      "stars": 29826
+      "stars": 29833
     },
     "headscale": {
       "full_name": "juanfont/headscale",
       "host": "github",
       "latest_release": "v0.29.8",
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-26",
-      "stars": 46194
+      "stars": 46225
     },
     "healthchecks": {
       "full_name": "healthchecks/healthchecks",
       "host": "github",
       "latest_release": "v5.0.3",
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-10-27",
-      "stars": 10567
+      "stars": 10569
     },
     "helm": {
       "full_name": "helm/helm",
       "host": "github",
       "latest_release": "v4.3.2",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-13",
-      "stars": 30514
+      "stars": 30527
     },
     "incus": {
       "full_name": "lxc/incus",
@@ -359,16 +359,16 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-28",
       "released_at": "2026-11-27",
-      "stars": 6761
+      "stars": 6781
     },
     "infisical": {
       "full_name": "Infisical/infisical",
       "host": "github",
       "latest_release": "v0.167.17",
       "license": null,
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-27",
-      "stars": 30871
+      "stars": 30896
     },
     "ingress-nginx": {
       "full_name": "kubernetes/ingress-nginx",
@@ -377,7 +377,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-03-23",
       "released_at": "2026-03-19",
-      "stars": 19428
+      "stars": 19427
     },
     "jaeger": {
       "full_name": "jaegertracing/jaeger",
@@ -386,14 +386,14 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-28",
       "released_at": "2026-11-05",
-      "stars": 23456
+      "stars": 23462
     },
     "k0s": {
       "full_name": "k0sproject/k0s",
       "host": "github",
       "latest_release": "v1.37.2+k0s.1",
       "license": null,
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-06",
       "stars": 6626
     },
@@ -404,25 +404,25 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-26",
       "released_at": "2026-11-03",
-      "stars": 34560
+      "stars": 34570
     },
     "keycloak": {
       "full_name": "keycloak/keycloak",
       "host": "github",
       "latest_release": "26.8.2",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-05",
-      "stars": 38109
+      "stars": 38125
     },
     "kopia": {
       "full_name": "kopia/kopia",
       "host": "github",
       "latest_release": "v0.23.1",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-06-16",
-      "stars": 14860
+      "stars": 14915
     },
     "kube-bench": {
       "full_name": "aquasecurity/kube-bench",
@@ -436,29 +436,29 @@
     "kube-prometheus-stack": {
       "full_name": "prometheus-community/helm-charts",
       "host": "github",
-      "latest_release": "prometheus-smartctl-exporter-0.19.3",
+      "latest_release": "kube-prometheus-stack-94.2.2",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-27",
-      "released_at": "2026-11-27",
-      "stars": 6238
+      "pushed_at": "2026-11-29",
+      "released_at": "2026-11-29",
+      "stars": 6239
     },
     "kustomize": {
       "full_name": "kubernetes-sigs/kustomize",
       "host": "github",
       "latest_release": "kustomize/v5.8.3",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-10-08",
-      "stars": 12221
+      "stars": 12223
     },
     "kyverno": {
       "full_name": "kyverno/kyverno",
       "host": "github",
       "latest_release": "v1.20.0",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-12",
-      "stars": 8388
+      "stars": 8390
     },
     "local-path-provisioner": {
       "full_name": "rancher/local-path-provisioner",
@@ -467,23 +467,23 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-08-05",
-      "stars": 2963
+      "stars": 2964
     },
     "loki": {
       "full_name": "grafana/loki",
       "host": "github",
       "latest_release": "v3.7.11",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "released_at": "2026-11-27",
-      "stars": 29280
+      "stars": 29295
     },
     "longhorn": {
       "full_name": "longhorn/longhorn",
       "host": "github",
       "latest_release": "v1.13.0",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-09-29",
       "stars": 8088
     },
@@ -494,16 +494,16 @@
       "license": "AGPL-3.0",
       "pushed_at": "2026-04-24",
       "released_at": "2025-10-16",
-      "stars": 61264
+      "stars": 61273
     },
     "netdata": {
       "full_name": "netdata/netdata",
       "host": "github",
       "latest_release": "v2.13.0",
       "license": "GPL-3.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "released_at": "2026-11-19",
-      "stars": 81682
+      "stars": 81693
     },
     "node-exporter": {
       "full_name": "prometheus/node_exporter",
@@ -512,7 +512,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-19",
       "released_at": "2026-11-19",
-      "stars": 13980
+      "stars": 13983
     },
     "ntfy": {
       "full_name": "binwiederhier/ntfy",
@@ -521,7 +521,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-27",
-      "stars": 35809
+      "stars": 35824
     },
     "oauth2-proxy": {
       "full_name": "oauth2-proxy/oauth2-proxy",
@@ -530,7 +530,7 @@
       "license": "MIT",
       "pushed_at": "2026-11-28",
       "released_at": "2026-11-05",
-      "stars": 15417
+      "stars": 15419
     },
     "openbao": {
       "full_name": "openbao/openbao",
@@ -539,16 +539,16 @@
       "license": "MPL-2.0",
       "pushed_at": "2026-11-26",
       "released_at": "2026-11-19",
-      "stars": 9307
+      "stars": 9319
     },
     "openobserve": {
       "full_name": "openobserve/openobserve",
       "host": "github",
       "latest_release": "v1.2.0",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-24",
-      "stars": 23204
+      "stars": 23213
     },
     "opentofu": {
       "full_name": "opentofu/opentofu",
@@ -557,7 +557,7 @@
       "license": "MPL-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-23",
-      "stars": 31028
+      "stars": 31037
     },
     "otel-collector": {
       "full_name": "open-telemetry/opentelemetry-collector",
@@ -566,16 +566,16 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-26",
       "released_at": "2026-11-23",
-      "stars": 7818
+      "stars": 7821
     },
     "pocket-id": {
       "full_name": "pocket-id/pocket-id",
       "host": "github",
       "latest_release": "v2.19.3",
       "license": "BSD-2-Clause",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-15",
-      "stars": 10525
+      "stars": 10534
     },
     "podman": {
       "full_name": "containers/podman",
@@ -584,7 +584,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-28",
       "released_at": "2026-11-24",
-      "stars": 33416
+      "stars": 33431
     },
     "postgres-operator-zalando": {
       "full_name": "zalando/postgres-operator",
@@ -593,25 +593,25 @@
       "license": "MIT",
       "pushed_at": "2026-11-23",
       "released_at": "2026-10-02",
-      "stars": 5275
+      "stars": 5276
     },
     "prometheus": {
       "full_name": "prometheus/prometheus",
       "host": "github",
       "latest_release": "v3.16.0",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-05",
-      "stars": 67938
+      "stars": 68034
     },
     "pulumi": {
       "full_name": "pulumi/pulumi",
       "host": "github",
       "latest_release": "v3.278.0",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-25",
-      "stars": 25953
+      "stars": 25962
     },
     "pyroscope": {
       "full_name": "grafana/pyroscope",
@@ -620,7 +620,7 @@
       "license": "AGPL-3.0",
       "pushed_at": "2026-11-28",
       "released_at": "2026-11-20",
-      "stars": 11741
+      "stars": 11746
     },
     "redis": {
       "full_name": "redis/redis",
@@ -629,25 +629,25 @@
       "license": null,
       "pushed_at": "2026-11-28",
       "released_at": "2026-11-22",
-      "stars": 77674
+      "stars": 77785
     },
     "renovate": {
       "full_name": "renovatebot/renovate",
       "host": "github",
       "latest_release": "45.4.0",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "released_at": "2026-11-28",
-      "stars": 23320
+      "stars": 23332
     },
     "restic": {
       "full_name": "restic/restic",
       "host": "github",
       "latest_release": "v0.20.0",
       "license": "BSD-2-Clause",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-19",
-      "stars": 37535
+      "stars": 37560
     },
     "rook-ceph": {
       "full_name": "rook/rook",
@@ -656,7 +656,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-24",
-      "stars": 13723
+      "stars": 13724
     },
     "sealed-secrets": {
       "full_name": "bitnami-labs/sealed-secrets",
@@ -665,25 +665,25 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-26",
       "released_at": "2026-10-26",
-      "stars": 9362
+      "stars": 9365
     },
     "sentry": {
       "full_name": "getsentry/sentry",
       "host": "github",
       "latest_release": "26.11.0",
       "license": null,
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-15",
-      "stars": 45894
+      "stars": 45902
     },
     "signoz": {
       "full_name": "SigNoz/signoz",
       "host": "github",
       "latest_release": "v0.152.0",
       "license": null,
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-26",
-      "stars": 32751
+      "stars": 32760
     },
     "sloth": {
       "full_name": "slok/sloth",
@@ -701,16 +701,16 @@
       "license": "MPL-2.0",
       "pushed_at": "2026-11-23",
       "released_at": "2026-07-23",
-      "stars": 23894
+      "stars": 23907
     },
     "tailscale": {
       "full_name": "tailscale/tailscale",
       "host": "github",
       "latest_release": "v1.104.7",
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "released_at": "2026-11-12",
-      "stars": 39809
+      "stars": 39872
     },
     "talos-linux": {
       "full_name": "siderolabs/talos",
@@ -719,16 +719,16 @@
       "license": "MPL-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-24",
-      "stars": 11614
+      "stars": 11615
     },
     "tempo": {
       "full_name": "grafana/tempo",
       "host": "github",
       "latest_release": "v3.1.1",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-10-21",
-      "stars": 5595
+      "stars": 5600
     },
     "terraform": {
       "full_name": "hashicorp/terraform",
@@ -737,7 +737,7 @@
       "license": null,
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-11",
-      "stars": 50392
+      "stars": 50407
     },
     "tetragon": {
       "full_name": "cilium/tetragon",
@@ -746,7 +746,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-10-30",
-      "stars": 5243
+      "stars": 5245
     },
     "thanos": {
       "full_name": "thanos-io/thanos",
@@ -755,7 +755,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-26",
       "released_at": "2026-10-27",
-      "stars": 14295
+      "stars": 14296
     },
     "traefik": {
       "full_name": "traefik/traefik",
@@ -764,7 +764,7 @@
       "license": "MIT",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-23",
-      "stars": 65792
+      "stars": 65823
     },
     "trivy": {
       "full_name": "aquasecurity/trivy",
@@ -773,25 +773,25 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-11-27",
       "released_at": "2026-11-05",
-      "stars": 39858
+      "stars": 39886
     },
     "uptime-kuma": {
       "full_name": "louislam/uptime-kuma",
       "host": "github",
       "latest_release": "2.5.12",
       "license": "MIT",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "released_at": "2026-11-17",
-      "stars": 95001
+      "stars": 95036
     },
     "valkey": {
       "full_name": "valkey-io/valkey",
       "host": "github",
       "latest_release": "9.2.1",
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-26",
-      "stars": 27918
+      "stars": 27929
     },
     "vault": {
       "full_name": "hashicorp/vault",
@@ -800,43 +800,43 @@
       "license": null,
       "pushed_at": "2026-11-25",
       "released_at": "2026-11-12",
-      "stars": 36575
+      "stars": 36576
     },
     "vector": {
       "full_name": "vectordotdev/vector",
       "host": "github",
       "latest_release": "v0.62.0",
       "license": "MPL-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-16",
-      "stars": 22998
+      "stars": 23011
     },
     "velero": {
       "full_name": "vmware-tanzu/velero",
       "host": "github",
       "latest_release": "v1.19.0",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-23",
-      "stars": 10387
+      "stars": 10390
     },
     "victoriametrics": {
       "full_name": "VictoriaMetrics/VictoriaMetrics",
       "host": "github",
       "latest_release": "v1.157.0",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-23",
-      "stars": 18236
+      "stars": 18246
     },
     "woodpecker-ci": {
       "full_name": "woodpecker-ci/woodpecker",
       "host": "github",
       "latest_release": "v3.21.0",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-25",
-      "stars": 8300
+      "stars": 8303
     },
     "zitadel": {
       "full_name": "zitadel/zitadel",
@@ -845,16 +845,16 @@
       "license": "AGPL-3.0",
       "pushed_at": "2026-11-28",
       "released_at": "2026-11-25",
-      "stars": 15671
+      "stars": 15678
     },
     "zot": {
       "full_name": "project-zot/zot",
       "host": "github",
       "latest_release": "v2.1.23",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "released_at": "2026-11-02",
-      "stars": 3091
+      "stars": 3095
     }
   }
 }
